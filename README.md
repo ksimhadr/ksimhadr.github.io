@@ -14,7 +14,7 @@ I tested each approach against a specific engineering decision. These simulated 
 
 | Study | What changed |
 |---|---|
-| [YieldLens](https://ksimhadr.github.io/#YieldLens) | Know where to look first · Four yield situations traced to a site and bin. On small lots, a Random Forest named the right pattern in 96% of cases against 76% for statistics, with more false alarms. |
+| [YieldLens](https://ksimhadr.github.io/#YieldLens) | Find the likely cause faster · On simulated 25-wafer lots of 250,000 dies, a Random Forest ranked the right cause first in 98% of cases, against 92% for hand-written rules. |
 | [ReleaseDiff](https://ksimhadr.github.io/#ReleaseDiff) | Stop risky program changes · A row compare missed all 100 bin-map edits. The rule-based audit caught them all. |
 | [GuardBand](https://ksimhadr.github.io/#GuardBand) | Catch outliers that single tests miss · Joint anomaly detection caught 506 of 625, against 43 one test at a time. Correlation drift raised false flags from 171 to 6,490. |
 | [LimitIQ](https://ksimhadr.github.io/#LimitIQ) | Stop chasing sites that are fine · Temperature correction by linear regression cut false site alarms from 15 to zero. |
