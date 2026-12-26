@@ -14,7 +14,7 @@ I tested each approach against a specific engineering decision. These simulated 
 
 | Study | What changed |
 |---|---|
-| [YieldLens](https://ksimhadr.github.io/#YieldLens) | Median lead of 10.5 in 600 · Across 20 seeds the forest beat the rule by 0 to 24 cases, with a median of 11.5 more false alarms on stable batches. |
+| [YieldLens](https://ksimhadr.github.io/#YieldLens) | Know where to look first · Four yield situations traced to a site and bin. On small lots, a Random Forest named the right pattern in 96% of cases against 76% for statistics, with more false alarms. |
 | [ReleaseDiff](https://ksimhadr.github.io/#ReleaseDiff) | 100 missed edits · A comparison of test rows alone missed every mapping-only edit. |
 | [GuardBand](https://ksimhadr.github.io/#GuardBand) | 171 to 6,490 · Nominal flags from a joint screen after the correlation shifted from 0.93 to 0.76. |
 | [LimitIQ](https://ksimhadr.github.io/#LimitIQ) | 15 fewer false alerts · Temperature correction reduced false site-day alerts from 15 to zero in this replay. |
