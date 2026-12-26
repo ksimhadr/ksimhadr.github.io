@@ -15,12 +15,12 @@ I tested each approach against a specific engineering decision. These simulated 
 | Study | What changed |
 |---|---|
 | [YieldLens](https://ksimhadr.github.io/#YieldLens) | Know where to look first · Four yield situations traced to a site and bin. On small lots, a Random Forest named the right pattern in 96% of cases against 76% for statistics, with more false alarms. |
-| [ReleaseDiff](https://ksimhadr.github.io/#ReleaseDiff) | 100 missed edits · A comparison of test rows alone missed every mapping-only edit. |
-| [GuardBand](https://ksimhadr.github.io/#GuardBand) | 171 to 6,490 · Nominal flags from a joint screen after the correlation shifted from 0.93 to 0.76. |
-| [LimitIQ](https://ksimhadr.github.io/#LimitIQ) | 15 fewer false alerts · Temperature correction reduced false site-day alerts from 15 to zero in this replay. |
-| [STDF Explorer](https://ksimhadr.github.io/#STDF-Explorer) | 901 vs 239 · 901 failed attempts included repeat measurements. Only 239 devices still failed after retest. |
-| [ADC Insight](https://ksimhadr.github.io/#ADC-Insight) | 52.3% fewer samples · Extending 966 of 2,400 captures left 10 decisions different from the full measurement. |
-| [WaferVision](https://ksimhadr.github.io/#WaferVision) | 100 wrong routes · At 75% relocation, 100 of 182 maps that met the 90% score threshold went to the wrong class. |
+| [ReleaseDiff](https://ksimhadr.github.io/#ReleaseDiff) | Stop risky program changes · A row compare missed all 100 bin-map edits. The rule-based audit caught them all. |
+| [GuardBand](https://ksimhadr.github.io/#GuardBand) | Catch outliers that single tests miss · Joint anomaly detection caught 506 of 625, against 43 one test at a time. Correlation drift raised false flags from 171 to 6,490. |
+| [LimitIQ](https://ksimhadr.github.io/#LimitIQ) | Stop chasing sites that are fine · Temperature correction by linear regression cut false site alarms from 15 to zero. |
+| [STDF Explorer](https://ksimhadr.github.io/#STDF-Explorer) | Know the real yield after retest · One public tester log reads 88.5%, 92.2% or 95.4%, depending on how retests are counted. |
+| [ADC Insight](https://ksimhadr.github.io/#ADC-Insight) | Cut test time, keep the risk visible · Adaptive sampling saved 52.3% of samples and changed 10 of 2,400 decisions. |
+| [WaferVision](https://ksimhadr.github.io/#WaferVision) | Know when not to trust the AI · Of 182 maps scored at least 0.90 under heavy noise, 100 were wrong. |
 
 Source code is private. [Contact me for a walkthrough](https://www.linkedin.com/in/karthiksimhadri/).
 
